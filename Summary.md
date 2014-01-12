@@ -3,6 +3,8 @@
     * <https://github.com/akechi/sous-vide/wiki/chicken>
 * 牛
     * 61C
+    * ハツが安い上に脂身少なく、コリコリして最強
 * 豚
 * 魚
     * ふつうに蒸しましょう
+    * <https://github.com/akechi/sous-vide/wiki/chicken>
