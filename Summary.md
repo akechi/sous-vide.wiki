@@ -1,6 +1,6 @@
 * 鶏
-    * 58C
-    * <https://github.com/akechi/sous-vide/wiki/Chicken>
+    * 58C 1.5h+
+    * (nomiku公式サイトには40mとあるけど怖すぎる)
 * 牛
     * 61C(?)
     * ハツが安い上に脂身少なく、コリコリして最強
