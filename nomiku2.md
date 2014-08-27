@@ -46,7 +46,7 @@ Nomiku2購入について
 - 値段重視ならUS
 - 違いは$40（１人あたり$10）
 
-![http://d.pr/i/ius1](http://d.pr/i/ius1)
+![http://d.pr/i/ius1.jpg](http://d.pr/i/ius1.jpg)
 
 
 ## なんか
