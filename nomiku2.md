@@ -1,7 +1,7 @@
 Nomiku2購入について
 
 ## 概要
-Nomikuは温水の温度を一定に保つことによって低温調理を行える機器です。このたび最新型が出ます。
+Nomikuは温水の温度を一定に保つことによって低温調理をスムーズに行える機器です。このたび最新型が出ます。
 なんかKickstarterで499ドル4つという安い価格で買えるらしい。→買いましょう
 
 [Kickstarterのページ](https://www.kickstarter.com/projects/nomiku/new-nomiku-sous-vide-wifi-connected-and-made-in-th)
