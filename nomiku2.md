@@ -4,6 +4,7 @@ Nomiku2購入について
 
 なんかKickstarterで499ドル4つという安い価格で買えるらしい。
 
+[Kickstarterのページ](https://www.kickstarter.com/projects/nomiku/new-nomiku-sous-vide-wifi-connected-and-made-in-th)
 
 ## 各種費用
 
