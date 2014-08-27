@@ -16,7 +16,7 @@ Nomiku2購入について
 - @supermomonga
 - @deris0126
 - doom_k
-- 未定
+- もう一人(います)
 
 
 ## 各種費用
