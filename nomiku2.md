@@ -6,6 +6,16 @@ Nomiku2購入について
 
 [Kickstarterのページ](https://www.kickstarter.com/projects/nomiku/new-nomiku-sous-vide-wifi-connected-and-made-in-th)
 
+
+![http://d.pr/i/UshR.jpg](http://d.pr/i/UshR.jpg)
+
+4人で共同購入しようというのが趣旨。
+
+## 買う人
+
+- @supermomonga
+
+
 ## 各種費用
 
 ## 金と物と人の時間に対する流れ
