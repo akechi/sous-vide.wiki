@@ -40,6 +40,9 @@ This project will be funded on Thu, Sep 11 2014 8:43 PM +09:00.
 - 日本への送料
   - わからん
 
+![http://d.pr/i/Cttg+](http://d.pr/i/Cttg+)
+
+
 日本への送料がわからんのでちょっと多めに@ujihisaさんに振り込んでおき、余った分を返金という案がある
 
 ## Canadaに送るかUSに送るか
@@ -53,7 +56,13 @@ This project will be funded on Thu, Sep 11 2014 8:43 PM +09:00.
 ![http://d.pr/i/ius1.jpg](http://d.pr/i/ius1.jpg)
 
 
-## なんか
-## なんか
-## なんか
+## 金額
+
+本体代 $499 / 4 = $124.75
+関税＋国際送料 $50
+
+124.75+50 ≒ 175 ≒ 18,400円
+というわけで18,400円 の振込でよさそう。
+
+
 ## 質問不明点等をここに書ける
