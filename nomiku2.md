@@ -66,7 +66,7 @@ USD 124.75+50 = USD 174.75 ≒ CAD 195.28312499999998 (including 不便為替手
 
 振込先をメールで送るので連絡のつくメールアドレス書いて下さい
 
-- deris0126: 
+- deris0126: deris0126@gmail.com
 - doom_k: negineesan@gmail.com
 - edtion1: 
 
