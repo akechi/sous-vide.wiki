@@ -1,4 +1,10 @@
-* 鶏
+* 鶏もも (chicken thigh)
+    * 67C 1.5h
+    * (一分くらい最初に80C) http://dabo4217.rakusaba.jp/2015/05/20/%E4%BD%8E%E6%B8%A9%E8%AA%BF%E7%90%86%E3%81%A8%E9%A3%9F%E3%81%AE%E5%AE%89%E5%85%A8%EF%BC%9A%E4%BD%95%E5%BA%A6%E3%81%AA%E3%82%89%E5%AE%89%E5%85%A8%E3%81%AA%E3%81%AE%E3%81%8B%EF%BC%9F/
+    * 同時にゆでたまごも作れる
+* ゆでたまご
+    * 67C 30min
+* 鶏胸 (chicken breast)
     * 58C 1.5h+
     * (nomiku公式サイトには40mとあるけど怖すぎる)
 * 牛
